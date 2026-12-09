@@ -47,6 +47,8 @@ jobs:
         run: python3 scripts/style_scan.py . --include-tests --strict
       - name: Verify seppia shared-source sync
         run: python3 scripts/verify_seppia_sync.py
+      - name: Run profile_mem self-test (40 host bugs + 0 false positives)
+        run: python3 scripts/test_profile_mem.py
 
   linux-cpu-tests:
     name: Linux CPU Tests (sm_86 Release)
